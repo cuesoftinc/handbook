@@ -8,6 +8,10 @@ Releases before 1.1.0 predate this file.
 
 ## [Unreleased]
 
+### Fixed
+
+- Browser telemetry drops every CSP violation report; these pages set no CSP.
+
 ## [1.4.1] - 2026-12-01
 
 ### Changed
