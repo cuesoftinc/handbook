@@ -21,5 +21,10 @@
     trackUserInteractions: true,
     trackLongTasks: true,
     defaultPrivacyLevel: 'mask-user-input',
+    // This static page sets no CSP, so every csp_violation report comes from a policy injected in front of it and is not ours.
+    beforeSend: function (event) {
+      var error = event.type === 'error' ? event.error : undefined;
+      return !(error && /^csp_violation:/.test(error.message || ''));
+    },
   });
 })();
