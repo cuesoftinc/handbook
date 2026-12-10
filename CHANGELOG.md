@@ -11,6 +11,7 @@ Releases before 1.1.0 predate this file.
 ### Changed
 
 - Design system updated to 1.128.0.
+
 ### Fixed
 
 - Browser telemetry drops every CSP violation report; these pages set no CSP.
