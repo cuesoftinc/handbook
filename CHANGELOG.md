@@ -8,6 +8,8 @@ Releases before 1.1.0 predate this file.
 
 ## [Unreleased]
 
+## [1.4.2] - 2026-12-11
+
 ### Removed
 
 - Phone-width site index browser test and its Chromium step
