@@ -42,7 +42,8 @@ do not pass them outside Cuesoft.
 
 ## Who sees it
 
-- **Airtable** stores these records. Its servers are in the United States.
+- **Cueprise**, our own platform, stores these records. It runs on Google Cloud
+  in the United States.
 - **Your bank, and our accounting records in QuickBooks**, receive what is
   needed to make and account for payment.
 - **Brevo** carries email we send you.
@@ -104,7 +105,9 @@ tools Cuesoft has not approved. A breach is reported at once to
 [hello@cuesoft.io](mailto:hello@cuesoft.io), and the privacy policy's
 [breach notification page](https://privacy.cuesoft.io/handling/breach/) says
 what we do next.
-<!-- TODO(owner): which roles hold access to the personnel records in Airtable and QuickBooks -->
+In Cueprise, only people whose role includes HR can open these records. You see
+and correct your own at account.cuesoft.io.
+<!-- TODO(owner): which roles hold access to the accounting records in QuickBooks -->
 
 ## Where it goes and what protects it
 
@@ -116,16 +119,16 @@ safeguards on the privacy policy's
 safeguards. We do not sell personal data.
 
 Brevo's data processing terms are part of its terms of service. Intuit's
-QuickBooks terms point to a QuickBooks data processing agreement. Airtable's
-data processing addendum binds only once it is signed. The account site at
+QuickBooks terms point to a QuickBooks data processing agreement. Google's
+Cloud Data Processing Addendum covers Google Cloud. The account site at
 account.cuesoft.io is Cuesoft's own platform. It also holds the details you
 enter there: your profile, work history, payout bank details and identity
 check.
-<!-- TODO(owner): whether Airtable's data processing addendum has been signed -->
 
 ## Keeping and deleting it
 
-The period above is the six years after the engagement ends. The privacy
+The period above is the six years after the engagement ends. When it is over we
+delete the record in Cueprise. The privacy
 policy's [retention page](https://privacy.cuesoft.io/handling/retention/)
 carries the same rule. Where a legal duty or a dispute requires us to keep a
 record longer, we keep only what it needs, for as long as it needs.
